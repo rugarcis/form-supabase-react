@@ -1,0 +1,69 @@
+.form {
+	display: flex;
+	justify-content: center;
+	margin-top: 60px;
+}
+
+.form form {
+	background: #1e1e2f;
+	padding: 30px 40px;
+	border-radius: 12px;
+	width: 400px;
+}
+
+.form h1 {
+	text-align: center;
+	margin-bottom: 40px;
+	color: #ffffff;
+	font-size: 30pt;
+}
+
+.form label {
+	display: block;
+	margin-bottom: 5px;
+	margin-top: 15px;
+	color: #ccc;
+	font-size: 14px;
+}
+
+.form input,
+.form textarea,
+.form select {
+	width: 100%;
+	padding: 10px;
+	border-radius: 6px;
+	border: none;
+	outline: none;
+	background: #2a2a40;
+	color: white;
+	font-size: 14px;
+}
+
+.form textarea {
+	resize: none;
+	height: 100px;
+}
+
+.form input:focus,
+.form textarea:focus,
+.form select:focus {
+	border: 1px solid #4f8cff;
+}
+
+.form button {
+	width: 100%;
+	margin-top: 20px;
+	margin-bottom: 12px;
+	padding: 12px;
+	background: #4f8cff;
+	border: none;
+	border-radius: 8px;
+	color: white;
+	font-weight: bold;
+	cursor: pointer;
+	transition: 0.3s;
+}
+
+.form button:hover {
+	background: #3a6edc;
+}
